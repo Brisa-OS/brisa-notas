@@ -2,7 +2,7 @@
 
 # Brisa Notas
 
-<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+<p align="center"><img src="imagens/tela.png" width="80%" alt="Captura de tela no tablet"></p>
 
 Notas rápidas em .txt, com busca sem acento, lixeira com desfazer e salvamento automático.
 
@@ -21,8 +21,8 @@ Toque em **+** para uma nota nova; a primeira linha é o título. Ela é salva s
 
 O Brisa OS foi feito e testado em **um aparelho específico**. Em outro hardware precisa de adaptação (DTS, U-Boot,
 drivers e calibração do touch são deste tablet), mas a interface, a loja e os apps independem dele: veja
-[quais tablets têm mais chance](https://github.com/Brisa-OS/brisa-os/blob/main/docs/15-compatibilidade.md) e
-[como portar](https://github.com/Brisa-OS/brisa-os/blob/main/docs/16-portar-para-outra-placa.md).
+[quais tablets têm mais chance](https://github.com/Brisa-OS/brisa-os/blob/main/GUIA.md#compatibilidade) e
+[como portar](https://github.com/Brisa-OS/brisa-os/blob/main/GUIA.md#portar-para-outro-tablet).
 
 | Item | Peça |
 |---|---|
@@ -38,7 +38,7 @@ drivers e calibração do touch são deste tablet), mas a interface, a loja e os
 | Botões | Liga, Volume −/+, Home (LRADC) |
 | Conectores | micro-USB OTG (também usado no modo FEL para gravação), microSD, carregador DC, fone |
 
-Detalhes, fotos da placa e o diário da engenharia reversa: [`docs/01-hardware.md`](https://github.com/Brisa-OS/brisa-os/blob/main/docs/01-hardware.md).
+Mais detalhes (compatibilidade, portar, NAND, criar apps): [guia do Brisa OS](https://github.com/Brisa-OS/brisa-os/blob/main/GUIA.md).
 
 ## Conteúdo
 
